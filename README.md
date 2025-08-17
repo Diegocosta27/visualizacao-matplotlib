@@ -53,9 +53,3 @@ Durante este projeto, pude reforçar:
 - Comparar temperatura com outras variáveis (como umidade ou pressão).  
 - Explorar bibliotecas mais avançadas de visualização (**Seaborn, Plotly**).  
 - Criar um **dashboard interativo** para facilitar a análise contínua.  
-
----
-
-## 🧑‍💻 Autor
-Diego Costa  
-Analista de Dados Júnior em formação | Explorando Python, Análise de Dados e Visualização
